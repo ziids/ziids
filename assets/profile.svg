@@ -1,0 +1,123 @@
+<svg width="1010" height="520" viewBox="0 0 1010 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="windowClip">
+      <rect x="0" y="0" width="1010" height="520" rx="10" />
+    </clipPath>
+    <!-- Typing clip for "whoami" -->
+    <clipPath id="whoamiClip">
+      <rect x="0" y="60" width="132" height="32">
+        <animate attributeName="width" values="132;172;184;195;206;218;280" dur="0.55s" begin="0.2s" calcMode="discrete" fill="freeze" />
+      </rect>
+    </clipPath>
+    <!-- Top-to-bottom print clip for ASCII Logo -->
+    <clipPath id="logoClip">
+      <rect x="20" y="106" width="360" height="0">
+        <animate attributeName="height" from="0" to="340" dur="0.7s" begin="0.8s" fill="freeze" />
+      </rect>
+    </clipPath>
+    <!-- Line-by-line print clip for Profile Info -->
+    <clipPath id="infoClip">
+      <rect x="392" y="104" width="600" height="0">
+        <animate attributeName="height" values="0;26;48;70;92;114;136;158;180;202;224;246;280" dur="0.85s" begin="0.85s" calcMode="discrete" fill="freeze" />
+      </rect>
+    </clipPath>
+    <!-- Left-to-right sweep clip for Color Palette -->
+    <clipPath id="paletteClip">
+      <rect x="396" y="388" width="0" height="44">
+        <animate attributeName="width" from="0" to="384" dur="0.45s" begin="1.75s" fill="freeze" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <!-- Window Body -->
+  <rect x="0" y="0" width="1010" height="520" rx="10" fill="#1E1E1E" />
+
+  <!-- Clipped Title Bar & Divider -->
+  <g clip-path="url(#windowClip)">
+    <rect x="0" y="0" width="1010" height="44" fill="#FFFFFF" />
+    <line x1="0" y1="44" x2="1010" y2="44" stroke="#D1D1D6" stroke-width="1" />
+  </g>
+
+  <!-- Hairline Window Border -->
+  <rect x="0.5" y="0.5" width="1009" height="519" rx="9.5" fill="none" stroke="#4A4A4D" stroke-width="1" />
+
+  <!-- macOS Traffic Lights -->
+  <circle cx="24" cy="22" r="7" fill="#FF5F57" stroke="#E0443E" stroke-width="0.5" />
+  <circle cx="46" cy="22" r="7" fill="#FEBC2E" stroke="#D89E24" stroke-width="0.5" />
+  <circle cx="68" cy="22" r="7" fill="#28C840" stroke="#1AAB29" stroke-width="0.5" />
+
+  <!-- Window Title -->
+  <text x="505" y="27" fill="#333333" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif" font-size="15" font-weight="600" text-anchor="middle">ziids@github.com</text>
+
+  <!-- Prompt Top (typing effect) -->
+  <text x="24" y="82" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" clip-path="url(#whoamiClip)">
+    <tspan font-weight="bold">ziids ~ % </tspan><tspan>whoami</tspan>
+  </text>
+
+  <!-- ASCII Logo (scanline reveal + subtle pulse) -->
+  <g clip-path="url(#logoClip)">
+    <text x="24" y="124" fill="#1E1E1E" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="16" letter-spacing="1.2px">
+      <animate attributeName="opacity" values="1;0.82;1" dur="4s" begin="1.6s" repeatCount="indefinite" />
+      <tspan x="24" dy="0" xml:space="preserve">====<tspan fill="#22C45E">++*</tspan>=======<tspan fill="#22C45E">*++*</tspan>============</tspan>
+      <tspan x="24" dy="21" xml:space="preserve">==<tspan fill="#22C45E">+@@@@@*</tspan>===<tspan fill="#22C45E">*@@@@@@</tspan>=====<tspan fill="#22C45E">+++*</tspan>==</tspan>
+      <tspan x="24" dy="21" xml:space="preserve">==<tspan fill="#22C45E">+@@@@@*</tspan>=<tspan fill="#22C45E">+@@@@@@@@</tspan>==<tspan fill="#22C45E">*#@@@@@#</tspan>=</tspan>
+      <tspan x="24" dy="21" xml:space="preserve">====<tspan fill="#22C45E">++*</tspan>=<tspan fill="#22C45E">+@@@@@@@@+</tspan>=<tspan fill="#22C45E">*@@@@@@@@+</tspan>=</tspan>
+      <tspan x="24" dy="21" xml:space="preserve">======<tspan fill="#22C45E">#@@@@@@@#*</tspan>=<tspan fill="#22C45E">+@@@@@@@@+</tspan>===</tspan>
+      <tspan x="24" dy="21" xml:space="preserve">====<tspan fill="#22C45E">*@@@@@@@#*</tspan>=<tspan fill="#22C45E">+@@@@@@@@+</tspan>=====</tspan>
+      <tspan x="24" dy="21" xml:space="preserve">====<tspan fill="#22C45E">*@@@@@#</tspan>==<tspan fill="#22C45E">#@@@@@@@#*</tspan>=======</tspan>
+      <tspan x="24" dy="21" xml:space="preserve">======<tspan fill="#22C45E">***</tspan>=<tspan fill="#22C45E">*#@@@@@@@#*</tspan>==<tspan fill="#22C45E">**</tspan>=====</tspan>
+      <tspan x="24" dy="21" xml:space="preserve">========<tspan fill="#22C45E">*@@@@@@@@#</tspan>===<tspan fill="#22C45E">#@@@@#</tspan>===</tspan>
+      <tspan x="24" dy="21" xml:space="preserve">======<tspan fill="#22C45E">+@@@@@@@@+</tspan>==<tspan fill="#22C45E">*#@@@@@@@</tspan>===</tspan>
+      <tspan x="24" dy="21" xml:space="preserve">====<tspan fill="#22C45E">+@@@@@@@@+</tspan>==<tspan fill="#22C45E">*@@@@@@@@+</tspan>====</tspan>
+      <tspan x="24" dy="21" xml:space="preserve">==<tspan fill="#22C45E">#@@@@@@@#*</tspan>==<tspan fill="#22C45E">+@@@@@@@@+</tspan>======</tspan>
+      <tspan x="24" dy="21" xml:space="preserve">=<tspan fill="#22C45E">#@@@@@@#*</tspan>==<tspan fill="#22C45E">*@@@@@@@@+*#@@@+</tspan>==</tspan>
+      <tspan x="24" dy="21" xml:space="preserve">=<tspan fill="#22C45E">*#@@@#</tspan>=====<tspan fill="#22C45E">*@@@@@#*</tspan>==<tspan fill="#22C45E">#@@@@@*</tspan>=</tspan>
+      <tspan x="24" dy="21" xml:space="preserve">==============<tspan fill="#22C45E">+++</tspan>======<tspan fill="#22C45E">#@@#+</tspan>==</tspan>
+    </text>
+  </g>
+  <!-- Profile Info (line-by-line reveal) -->
+  <g clip-path="url(#infoClip)">
+    <text x="396" y="124" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18">
+      <tspan x="396" dy="0" font-weight="bold" fill="#FFFFFF">ziids@github.com</tspan>
+      <tspan x="396" dy="22" fill="#6E6E73">-------------------</tspan>
+      <tspan x="396" dy="22"><tspan fill="#22C45E" font-weight="600">Subject</tspan><tspan fill="#F5F5F7">: Yazid Yusuf</tspan></tspan>
+      <tspan x="396" dy="22"><tspan fill="#22C45E" font-weight="600">Handle</tspan><tspan fill="#F5F5F7">: @ziids</tspan></tspan>
+      <tspan x="396" dy="22"><tspan fill="#22C45E" font-weight="600">Repositories</tspan><tspan fill="#F5F5F7">: 10</tspan></tspan>
+      <tspan x="396" dy="22"><tspan fill="#22C45E" font-weight="600">Stars</tspan><tspan fill="#F5F5F7">: 1</tspan></tspan>
+      <tspan x="396" dy="22"><tspan fill="#22C45E" font-weight="600">Followers</tspan><tspan fill="#F5F5F7">: 5</tspan></tspan>
+      <tspan x="396" dy="22"><tspan fill="#22C45E" font-weight="600">Following</tspan><tspan fill="#F5F5F7">: 3</tspan></tspan>
+      <tspan x="396" dy="22"><tspan fill="#22C45E" font-weight="600">Location</tspan><tspan fill="#F5F5F7">: Bekasi, West Java, Indonesia</tspan></tspan>
+      <tspan x="396" dy="22"><tspan fill="#22C45E" font-weight="600">Registered</tspan><tspan fill="#F5F5F7">: December 7, 2021</tspan></tspan>
+      <tspan x="396" dy="22" fill="#6E6E73">-------------------</tspan>
+      <tspan x="396" dy="22"><tspan fill="#22C45E" font-weight="600">Website</tspan><tspan fill="#F5F5F7">: https://www.yazidyusuf.my.id/</tspan></tspan>
+    </text>
+  </g>
+
+  <!-- Terminal Color Palette (left-to-right sweep) -->
+  <g clip-path="url(#paletteClip)" shape-rendering="crispEdges">
+    <!-- Standard ANSI row -->
+    <rect x="396" y="388" width="48" height="22" fill="#2E2E2E" />
+    <rect x="444" y="388" width="48" height="22" fill="#CA371B" />
+    <rect x="492" y="388" width="48" height="22" fill="#60C427" />
+    <rect x="540" y="388" width="48" height="22" fill="#C7C52F" />
+    <rect x="588" y="388" width="48" height="22" fill="#1F52C8" />
+    <rect x="636" y="388" width="48" height="22" fill="#CC61C8" />
+    <rect x="684" y="388" width="48" height="22" fill="#48C5C8" />
+    <rect x="732" y="388" width="48" height="22" fill="#C7C7C7" />
+    <!-- Bright ANSI row -->
+    <rect x="396" y="410" width="48" height="22" fill="#686868" />
+    <rect x="444" y="410" width="48" height="22" fill="#F46C66" />
+    <rect x="492" y="410" width="48" height="22" fill="#71EA67" />
+    <rect x="540" y="410" width="48" height="22" fill="#FDF066" />
+    <rect x="588" y="410" width="48" height="22" fill="#696FFA" />
+    <rect x="636" y="410" width="48" height="22" fill="#EB79FC" />
+    <rect x="684" y="410" width="48" height="22" fill="#5DF8FD" />
+    <rect x="732" y="410" width="48" height="22" fill="#FFFFFF" />
+  </g>
+
+  <!-- Prompt Bottom with Blinking Cursor -->
+  <text x="24" y="490" fill="#F5F5F7" font-family="'SF Mono', Menlo, Monaco, Consolas, monospace" font-size="18" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.2s" begin="2.15s" fill="freeze" />
+    <tspan font-weight="bold">ziids ~ %</tspan><tspan fill="#22C45E" dx="14" dy="-0.5">█<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" /></tspan>
+  </text>
+</svg>
